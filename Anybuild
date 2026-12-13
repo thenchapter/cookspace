@@ -9,6 +9,10 @@ config = laravel_config(
     composer_build_script = "post-update-cmd",
     node_package_manager = "npm",
     node_build_command = "npm run build",
+    commands = {
+        "start": "php -S 0.0.0.0:8080 -t public",
+        "after_deploy": "true",
+    },
 )
 
 build = laravel_build(config)
