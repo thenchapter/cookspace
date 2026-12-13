@@ -10,7 +10,6 @@ config = laravel_config(
     node_package_manager = "npm",
     node_build_command = "npm run build",
     commands = {
-        "start": "php -S 0.0.0.0:8080 -t public",
         "after_deploy": "php artisan --version",
     },
 )
